@@ -33,8 +33,6 @@ PIZZA-licious is a Java point-of-sale application for a pizza shop. It allows cu
 3. Open Main.java.
 4. Run the application.
 
-## Project Status
-Currently in development.
 
 ## Author
 Yusufade Diriye
